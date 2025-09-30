@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE and OS files
+.idea/
+.vscode/
+*.DS_Store
+
+# Output data
+*.json
+*.csv
+*.log
